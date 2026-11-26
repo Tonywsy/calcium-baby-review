@@ -41,6 +41,9 @@
   .pill.ok{background:#E7F7EE;color:var(--ok)}
   .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   @media(max-width:620px){.grid2{grid-template-columns:1fr}.chart{height:300px}}
+  .tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .tscroll table{margin-top:12px}
+  @media(max-width:620px){.tscroll table{min-width:520px;font-size:12.5px}}
   .src a{color:var(--formula);text-decoration:none;border-bottom:1px dashed var(--formula)}
   .src a:hover{opacity:.75}
   .src{font-size:12.5px;color:var(--sub);line-height:1.9}
@@ -49,6 +52,8 @@
   .legend{display:flex;gap:18px;justify-content:center;font-size:13px;margin-top:6px}
   .legend span{display:flex;align-items:center;gap:6px}
   .dot{width:11px;height:11px;border-radius:3px;display:inline-block}
+  .tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:7px;background:#E7F7EE;color:#2E6B4A;font-weight:700;white-space:nowrap;vertical-align:1px}
+  .tag.ind{background:#EFF2F8;color:#5A6B85}
 </style>
 </head>
 <body data-page-node-id="PQeX0sCCGbI3FNfKQo10Q7">
@@ -85,20 +90,20 @@
     <h2 data-page-node-id="2mMdIG5qIrCgzZX9ByJT0n">一、宝宝每天需要多少钙？</h2>
     <p class="note" data-page-node-id="hVIAUZ0d766EPVZbn05Juy">依据《中国居民膳食营养素参考摄入量（2023版）》：0-6月、7-12月为<b data-page-node-id="ORiyTBdTvsGAjzYvGQWB4I">适宜摄入量 AI</b>；1岁起为<b data-page-node-id="Z0f8GQNH1BWTJtnkJHfQga">推荐摄入量 RNI</b>。该量是"经口吃进去的总钙量"，含奶、辅食、强化食品等所有来源。<a class="src" href="https://www.hubpd.com/#/detail?contentId=7782220156100450346" target="_blank" data-page-node-id="F0NYx8LKvGhmm3WuAfyZ8c">[1]</a><a class="src" href="https://ima.qq.com/wiki/?shareId=81b68028943b94d0c081c723d7a849908b92b6bff32373c0701ee43df1c03b3c&amp;mediaId=pdf_4808809e5506a2f28f239177dfccca40_981242d326390ebf75f0d0bc1db65bda7351848600106343&amp;action=openDetailDrawer&amp;webFrom=10000171" target="_blank" data-page-node-id="4nR40AiGQg0K9470cUlC1k">[2]</a><a class="src" href="http://www.jjhospital.com.cn/html/content/26/03/28102.shtml" target="_blank" data-page-node-id="n6jV8V2nTXghFzc20gM3HB">[3]</a><a class="src" href="https://www.toutiao.com/article/7484159762569986601" target="_blank" data-page-node-id="y9MHTm0t1yCI9bNug3hASV">[4]</a></p>
     <div id="chartDRI" class="chart" data-page-node-id="ZLyEyUkUxsj8ukJqvWlsiY"></div>
-    <table data-page-node-id="GCku98uGh9pAbafkl0o7eO">
+    <div class="tscroll"><table data-page-node-id="GCku98uGh9pAbafkl0o7eO">
       <tr data-page-node-id="47SIXoh1EXxEAgZ4Vt35rj"><th data-page-node-id="ZWZR1Rpbm56fWoZLMsU2Mz">年龄段</th><th data-page-node-id="J9SLczRnBxp6J0UqGJ3u7Y">每日钙需求</th><th data-page-node-id="jHlXSNLAMyiDnd4yL0Mazd">指标类型</th><th data-page-node-id="h9D9nWN5sfzaNHDHRzBTcV">说明</th></tr>
       <tr data-page-node-id="30s7CrMnBRcdoxTL1UisXo"><td data-page-node-id="ZhghsDQjKWOl6HncZUGkdm">0-6月龄</td><td data-page-node-id="GSSlUfcob8Rlxl6CVRiIvH"><b data-page-node-id="RPpz1jtOrgZoShNqXY4Oh7">200 mg</b></td><td data-page-node-id="mHRjMGkEdxaPKi06w7iByJ">AI</td><td data-page-node-id="r7tSxoJ8kZrzgPztRvbzCF">纯奶期，母乳/配方奶即可满足</td></tr>
       <tr data-page-node-id="TqU7JvAF46NpVZVwe6HAo1"><td data-page-node-id="0TMstB0mDiAB57yL0BMAus">7-12月龄</td><td data-page-node-id="v5ELca1y4RsxFYQsmpAme9"><b data-page-node-id="D0EfNLAC4RocRBhRXOOg6r">350 mg</b></td><td data-page-node-id="WDb7p2fLlSH0J3VFx6ZH3N">AI</td><td data-page-node-id="ck8QGUr8sGbqYCjHzcRwzY">辅食添加期（2023版较旧版上调）</td></tr>
       <tr data-page-node-id="3LjeekUmYj9j6EvQk4r3Ub"><td data-page-node-id="lrGFDvLtdECsE2y9vZB4BX">1-3岁</td><td data-page-node-id="cMeLGl2OgsJpDnikHZeLZ9"><b data-page-node-id="jQg0DukZlpP79FUMluEHqw">500 mg</b></td><td data-page-node-id="FNGnz264Zx3UhAYvSr4gAb">RNI</td><td data-page-node-id="wrmwRjohmaGVZ6hfkU31Ek">奶类+多样化辅食</td></tr>
       <tr data-page-node-id="tflKGxt3CBMN1KrOini51x"><td data-page-node-id="R2L4lFE3ACtaZDm0WS0iHW">4-6岁</td><td data-page-node-id="ME9PH9q9MQNejhYnTwGulx"><b data-page-node-id="9t0wS6IqQ7EshtluH23pyw">600 mg</b></td><td data-page-node-id="lwAImkIQX9sAtTlrFsBrM0">RNI</td><td data-page-node-id="Mt9vAJzsg6aXnoZej2mjco">每日保证 300-500ml 奶</td></tr>
-    </table>
+    </table></div>
     <p class="note" data-page-node-id="u4pyhWWklHN3zBalifol6M">⚠️ 注意：2023版将 7-12月 AI 从旧版（2013版）的 250mg 上调至 <b data-page-node-id="obetYqjZ918lhGKrrUCy66">350mg</b>。网上仍有引用旧版 250mg 的资料，以最新版为准。<a class="src" href="https://www.hubpd.com/#/detail?contentId=7782220156100450346" target="_blank" data-page-node-id="acAb8If1tdOw7pQbqR84Mh">[1]</a></p>
   </div>
 
   <!-- 模块2：0-6月母乳vs配方奶账本 -->
   <div class="card" data-page-node-id="NpL67nlq1VCjlq8Z8EYgiu">
     <h2 data-page-node-id="D5P0Y11pn8TCgaGbmfkh5b">二、0-6月「钙账本」：母乳 vs 配方奶</h2>
-    <p class="note" data-page-node-id="0vV67UjicrvgsioaGZgZEu">以每日 <b data-page-node-id="xaXqZduF0oPEo0frUhDChu">750ml 奶量</b>为基准测算（此月龄常见奶量区间 700-1000ml）。母乳钙含量取常见中值 <b data-page-node-id="gevUSG9xjaJLgp0ioutbd7">32mg/100ml</b>（区间 30-34）<a class="src" href="https://www.kepuchina.cn/article/articleinfo?business_type=100&amp;classify=0&amp;ar_id=254283" target="_blank" data-page-node-id="nDZgEjHkVBWMTvr1U4nZqw">[5]</a><a class="src" href="https://health.people.com.cn/n1/2016/0601/c404200-28403017.html" target="_blank" data-page-node-id="Qd2oLVWdfRtGFoqsJT3mYn">[6]</a>；配方奶取 <b data-page-node-id="lxnAiXxNGyCHNhKSrKlVvf">50mg/100ml</b>（冲调后常见区间 40-60，此处取中值）<a class="src" href="https://health.baidu.com/m/detail/ar_6743469372529569963" target="_blank" data-page-node-id="MDjscncpsrNP8oJ4k6QK7q">[7]</a>（国标 GB 10765-2021 规定 1 段钙 12-35mg/100kJ，折算与上述区间一致<a class="src" href="http://www.qyfy.com.cn/news/news4/2024-11-15/3935.html" target="_blank">[8]</a>）；吸收率取较常被引用的母乳 <b data-page-node-id="BoxAhdqjvyPvjbZQglfSFJ">60%</b>、配方奶 <b data-page-node-id="3o9rynDnztXRrZFlpFWB0z">40%</b><a class="src" href="https://discovery.cctv.com/20070207/100790.shtml" target="_blank" data-page-node-id="OKMYPMJwGRF00K12MzowgN">[9]</a>。<br data-page-node-id="cWfj9UDEDGDsHliuqJ8UQJ">
+    <p class="note" data-page-node-id="0vV67UjicrvgsioaGZgZEu">以每日 <b data-page-node-id="xaXqZduF0oPEo0frUhDChu">750ml 奶量</b>为基准测算（此月龄常见奶量区间 700-1000ml）。母乳钙含量取常见中值 <b data-page-node-id="gevUSG9xjaJLgp0ioutbd7">32mg/100ml</b>（区间 30-34）<a class="src" href="https://www.kepuchina.cn/article/articleinfo?business_type=100&amp;classify=0&amp;ar_id=254283" target="_blank" data-page-node-id="nDZgEjHkVBWMTvr1U4nZqw">[5]</a><a class="src" href="https://health.people.com.cn/n1/2016/0601/c404200-28403017.html" target="_blank" data-page-node-id="Qd2oLVWdfRtGFoqsJT3mYn">[6]</a>；配方奶取 <b data-page-node-id="lxnAiXxNGyCHNhKSrKlVvf">50mg/100ml</b>（<b>市售 1 段奶粉罐身常见标注值</b>，多在 40-55 之间，此处取中值，各家配方不同）<a class="src" href="https://health.baidu.com/m/detail/ar_6743469372529569963" target="_blank" data-page-node-id="MDjscncpsrNP8oJ4k6QK7q">[7]</a>。国标 GB 10765-2021 给的是<b>区间</b>：钙 12-35mg/100kJ<a class="src" href="https://www.cfsa.net.cn/UpLoadFiles/news/upload/2021/2021-05/db12a227-68de-4240-861f-9fadb9565e0f.pdf" target="_blank">[8]</a>，按即食状态 250-295kJ/100ml 折算约 <b>30-100mg/100ml</b>——<b>国标里并没有“50”这个数</b>；吸收率取较常被引用的母乳 <b data-page-node-id="BoxAhdqjvyPvjbZQglfSFJ">60%</b>、配方奶 <b data-page-node-id="3o9rynDnztXRrZFlpFWB0z">40%</b><a class="src" href="https://discovery.cctv.com/20070207/100790.shtml" target="_blank" data-page-node-id="OKMYPMJwGRF00K12MzowgN">[9]</a>。<br data-page-node-id="cWfj9UDEDGDsHliuqJ8UQJ">
     <b data-page-node-id="WIdUuIpHa0tJMHkN6SwKxS">关于吸收率的口径差异（请务必了解）：</b>不同研究给出的数值差异较大——有来源为母乳 55%-60% / 配方奶约 40%<a class="src" href="https://discovery.cctv.com/20070207/100790.shtml" target="_blank" data-page-node-id="JnZ2rHt51cgU8m5EIGpQFy">[9]</a>，也有来源为母乳 67% / 配方奶 25%<a class="src" href="https://www.fckyy.org.cn/news/content/id/463/pid=16951.html" target="_blank" data-page-node-id="1l64LC7ihCcX7xLyX6HX2a">[10]</a>。若改按后者计算，净吸收会变成母乳约 161mg vs 配方奶约 94mg（高低关系反转）。本页采用前者作<b data-page-node-id="rnaAfz4zPhS4fJbuG68B6z">示意性估算</b>，但无论采用哪套口径，<b data-page-node-id="9hEaHiC5zScyCjvH3hjMXz">两种喂养方式的"钙摄入量"都达到 AI 标准</b>，这才是判断"够不够"的主要依据。</p>
     <div class="legend" data-page-node-id="mC35eYFc7cHkSuQYXeUWaR">
       <span data-page-node-id="jp2z4sGPJCAXts4d1F1tAN"><i class="dot" style="background:var(--breast)" data-page-node-id="WHDYIhz9NSonvSZP02MuQv"></i>母乳</span>
@@ -108,7 +113,7 @@
     <div class="alarm" data-page-node-id="Zddr5fMqyj92vyBpemz9qh">
       ⚠️ <b data-page-node-id="C3Ito0YMWAhl4BbiMXE6Tq">读图提醒：</b>AI 200mg 是"<b data-page-node-id="Lmjb4VRjyCFs0Pys3sFWrq">经口吃进去的总钙量</b>"标准，它只对应左边【每日摄入钙】这一组；右边【每日可吸收钙】是估算的<b data-page-node-id="CW0KAJdxMsBJmbhBERRK2B">净吸收量</b>，属于另一个概念。<b data-page-node-id="Eoc2GSjbDiIMbu0il3AvBE">请不要拿 144/150 去和 200 比大小</b>——两者不可直接比较。判断"够不够"，看的是摄入量是否达到 AI。<b>为什么不能这么比？下面的「算给你看」有完整解释。</b>
     </div>
-    <table data-page-node-id="9ARlVLKbbUfdtYNsCdvAg5">
+    <div class="tscroll"><table data-page-node-id="9ARlVLKbbUfdtYNsCdvAg5">
       <tr data-page-node-id="RXHqxNOQacfWBY2tboSRGD"><th data-page-node-id="jHphzs5hYPbv0gIXLCqSL9">项目</th><th data-page-node-id="qTmz9rM7zfa9YG1EVYgIZZ">母乳宝宝</th><th data-page-node-id="vEEyMbVM4dBhOaYvnebMPy">配方奶宝宝</th></tr>
       <tr data-page-node-id="z2NZeXZJ1SI3Xx8M7rJbqv"><td data-page-node-id="yyRvhEVDH53ROR7pXgd8L9">每100ml钙含量</td><td class="breast" data-page-node-id="J3bRa6gn88HWbDHTkXi0Vw">约 32 mg</td><td class="formula" data-page-node-id="6GNxEmsB2Bvs9kKd5Df3Qd">约 50 mg</td></tr>
       <tr data-page-node-id="0RI7kZbI98sx5nZBMLcFFs"><td data-page-node-id="E6WwMYVTDqth2s9aJBgExF">每日奶量（基准）</td><td data-page-node-id="WtGIf9lIOCrKRiOzjblP3c">750 ml</td><td data-page-node-id="YHzCfIVktMd7gT3lntfJZ0">750 ml</td></tr>
@@ -116,7 +121,13 @@
       <tr data-page-node-id="YaXREJVNNUPbitD96ce0h5"><td data-page-node-id="wUW2bZf7AilhypcA1cbwhM">钙吸收率（示意值）</td><td class="breast" data-page-node-id="drtNaBTaWqW0QcTas64K6W">约 60%</td><td class="formula" data-page-node-id="cyRBZvyhR6v38ftgvdm3yG">约 40%</td></tr>
       <tr data-page-node-id="X8QuZ9PavJpcEw1kgid0l6"><td data-page-node-id="HWOIZ44rK35J7Prx3P5qsV">每日实际可吸收钙（估算）</td><td class="breast" data-page-node-id="CU89PRztWVT4Kv8MRprLHv">约 144 mg</td><td class="formula" data-page-node-id="CyEBX4E13ftHT2WjIrePkN">约 150 mg</td></tr>
       <tr data-page-node-id="GLynmRo5qVB19GoUI4Fp8n"><td data-page-node-id="IqZbDR7gQwdrVTn0TrGzvK">摄入量对比 AI 200mg</td><td data-page-node-id="7LljcD9j2MojNdKZybBpaA"><span class="pill ok" data-page-node-id="pZXMcweapflHwkqe9EtDKi">达标 120%</span></td><td data-page-node-id="icK0BLaJhqKNI85JnWeFxx"><span class="pill ok" data-page-node-id="hYTYAlBnkSNuDOkSaJAEMA">达标 188%</span></td></tr>
-    </table>
+    </table></div>
+    <div class="note" style="background:#FBF7F3;border-radius:10px;padding:13px 15px;margin-top:12px;line-height:1.85">
+      <b style="color:#8A4A20">两个最容易被追问的口径，先在这里交代清楚：</b><br>
+      <b>① 母乳钙浓度有两套口径，各自闭环，别交叉相乘。</b>本页算账用 <b>32mg/100ml</b>（国内科普常用值，区间 30-35）<a class="src" href="https://www.kepuchina.cn/article/articleinfo?business_type=100&amp;classify=0&amp;ar_id=254283" target="_blank">[5]</a><a class="src" href="https://health.people.com.cn/n1/2016/0601/c404200-28403017.html" target="_blank">[6]</a>。另有一套更常见的国际口径：<b>259mg/L（约 26mg/100ml）× 780ml/天 ≈ 202mg</b><a class="src" href="http://beijinghong.com/a/201902/52552.html" target="_blank">[26]</a>——美国 IOM 2011 的 0-6 月 AI 200mg，正是<b>按健康母乳宝宝的平均摄入量</b>定出来的<a class="src" href="https://med.libretexts.org/Bookshelves/Nutrition/Principles_of_Nutritional_Assessment_3e_(Gibson_et_al.)/23:_Calcium_(Chapter_23a)/23.05:_Nutrient_reference_values_for_calcium_(23a.5)" target="_blank">[25]</a>，202 取整即 200。<br>
+      所以：用 26 算，750ml 是 <b>195mg</b>，比 200 低 2.5%——但 <b>AI 不是“及格线”，它是人群的平均摄入量</b>，195 和 200 在营养学上就是一回事；何况 200 本身是按 <b>780ml</b> 推出来的，本页统一用 750ml，只是让两种奶在同一奶量上比较。用 32 算，是 <b>240mg</b>。<b>两个算法都得不出“母乳宝宝钙不够”；但请不要拿 32 的浓度去套 AI 的推导，那是两套口径混用。</b><br>
+      <b>② 配方奶 50mg/100ml 是市售典型值，不是国标值。</b>国标只给区间（钙 12-35mg/100kJ，折算约 30-100mg/100ml），各家配方不同，<b>以罐身营养成分表为准</b>。做个最保守的校验：<b>就算按国标下限约 30mg/100ml 算，750ml 也有 225mg，仍高于 AI 200</b>——这条路怎么算都不会不够。
+    </div>
     <div class="calc" data-page-node-id="Duhy2tDl1lJiaTgsO15aQ9">
       📐 <b data-page-node-id="udxPPf6ZHZ9CPQrODEgVXP">算给你看：</b><br data-page-node-id="9sBiyVdC1odGIA4as16xeN">
       母乳：750ml × 32mg/100ml = <b data-page-node-id="45hWwtN1QubNla2fFnXoBP">240mg</b> 摄入；240 × 60% ≈ <b data-page-node-id="d4RJIbgpOBQDG3SmvOu1xC">144mg</b> 净吸收<br data-page-node-id="CZoPzcsxliX3RldQz4hwx0">
@@ -141,10 +152,12 @@
 
     <div class="mini-h">① 中国：6 个月内一般不用补充钙剂</div>
     <div class="quote">
-      "正常足月新生儿出生后 6 个月内<b>一般不用补充钙剂</b>。"<br>
-      —— 原卫生部《母婴健康素养——基本知识与技能（试行）》（卫办妇社函〔2012〕31 号）第二十六条
+      “婴儿从出生开始，应当在医生指导下每天补充<b>维生素 D 400-800 国际单位</b>。正常足月新生儿出生后 6 个月内<b>一般不用补充钙剂</b>。”<br>
+      —— 原卫生部《母婴健康素养——基本知识与技能（试行）》（卫办妇社函〔2012〕31 号）第二十六条（<b>原文两句连写，这里完整引用，不截半句</b>）
       <a class="src" href="https://www.nhc.gov.cn/wjw/gfxwj/201202/f02a200dcda34f62b86f0b768443b820.shtml" target="_blank">[11]</a>
     </div>
+    <p class="note" style="color:#8A4A20">这一条是<b>两个动作并列</b>：维 D 要从出生起补，钙一般不用补。<b>“不用补钙”绝不等于“什么都不用补”</b>——同一条文件里写得很清楚，别只记住后半句。</p>
+
     <p class="note">
       这是中国官方文件里最直接的一句。《中国居民膳食营养素参考摄入量（2023版）》配的量是 0-6月 200mg、7-12月 350mg、1-3岁 500mg<a class="src" href="https://www.hubpd.com/#/detail?contentId=7782220156100450346" target="_blank">[1]</a>——注意这是"每天应该吃到多少"，<b>不是"每天应该补多少"</b>，奶和辅食里的钙都算在里面。<br>
       中国营养学会《中国婴幼儿喂养指南（2022）》给的准则同样是：<b>母乳喂养不需要补钙</b><a class="src" href="https://www.cnsoc.org/learnnews/2622002015.html" target="_blank">[12]</a>。
@@ -165,7 +178,7 @@
 
     <div class="mini-h">④ 英国：政府的儿童补充剂方案里，压根没有钙</div>
     <p class="note">
-      英国 NHS 给家长的儿童维生素方案写得很具体：6 个月到 5 岁的孩子每天补充<b>维生素 A、C、D</b> 三项；母乳宝宝从出生起补维生素 D；每天喝超过 500ml 配方奶的孩子不用补<a class="src" href="https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/" target="_blank">[16]</a>。<br>
+      英国 NHS 给家长的儿童维生素方案写得很具体：6 个月到 5 岁的孩子每天补充<b>维生素 A、C、D</b> 三项；母乳宝宝从出生起补维生素 D；每天喝 500ml 以上配方奶的宝宝，<b>不需要的是这份维生素滴剂</b>（奶里已经强化过了，别把这句记成“不用管钙”）<a class="src" href="https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/" target="_blank">[16]</a>。<br>
       <b>这份清单里没有钙。</b>英国政府不会给健康孩子配钙补充剂——这是"做法"层面最直白的证据。
     </p>
 
@@ -178,32 +191,35 @@
   <div class="card">
     <h2>四、全球对照总表：没有一家推荐常规补钙</h2>
     <div id="chartIntl" class="chart"></div>
-    <table>
+    <div class="tscroll"><table>
       <tr><th style="width:24%">国家 / 机构</th><th>0-6月</th><th>7-12月</th><th>1-3岁</th><th style="width:30%">对"常规补钙"的态度</th></tr>
       <tr>
         <td><b>中国</b><br><span style="font-size:12px;color:var(--sub)">DRIs 2023 / 卫健委</span></td>
         <td>200 mg（AI）</td><td>350 mg（AI）</td><td>500 mg（RNI）</td>
-        <td>6 个月内<b>一般不用补充钙剂</b><a class="src" href="https://www.nhc.gov.cn/wjw/gfxwj/201202/f02a200dcda34f62b86f0b768443b820.shtml" target="_blank">[11]</a></td>
+        <td>6 个月内<b>一般不用补充钙剂</b><a class="src" href="https://www.nhc.gov.cn/wjw/gfxwj/201202/f02a200dcda34f62b86f0b768443b820.shtml" target="_blank">[11]</a><br><span class="tag">明文</span></td>
       </tr>
       <tr>
         <td><b>美国</b><br><span style="font-size:12px;color:var(--sub)">IOM 2011 / NIH / AAP</span></td>
         <td>200 mg（AI）</td><td>260 mg（AI）</td><td>700 mg（RDA）</td>
-        <td><b>"没有数据支持"</b>健康母乳儿补钙<a class="src" href="https://ods.od.nih.gov/factsheets/Calcium-Consumer/" target="_blank">[13]</a></td>
+        <td><b>"没有数据支持"</b>健康母乳儿补钙<a class="src" href="https://ods.od.nih.gov/factsheets/Calcium-Consumer/" target="_blank">[13]</a><br><span class="tag">明文</span></td>
       </tr>
       <tr>
         <td><b>日本</b><br><span style="font-size:12px;color:var(--sub)">厚生劳动省 2020</span></td>
-        <td>200 mg（目安量）</td><td>250 mg（目安量）</td><td>—</td>
-        <td>婴儿喂养建议中<b>无补钙剂</b><a class="src" href="https://www.mhlw.go.jp/content/10904750/000586577.pdf" target="_blank">[15]</a></td>
+        <td style="white-space:nowrap">200 mg<br><span style="font-size:11px;color:var(--sub)">目安量</span></td><td style="white-space:nowrap">250 mg<br><span style="font-size:11px;color:var(--sub)">目安量</span></td><td>—</td>
+        <td>婴儿喂养建议中<b>无补钙剂</b><a class="src" href="https://www.mhlw.go.jp/content/10904750/000586577.pdf" target="_blank">[15]</a><br><span class="tag ind">清单未见</span></td>
       </tr>
       <tr>
         <td><b>英国</b><br><span style="font-size:12px;color:var(--sub)">NHS</span></td>
         <td colspan="3">按正常喂养，不单列钙补充</td>
-        <td>儿童补充剂清单<b>只有 A、C、D，无钙</b><a class="src" href="https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/" target="_blank">[16]</a></td>
+        <td>儿童补充剂清单<b>只有 A、C、D，无钙</b><a class="src" href="https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/" target="_blank">[16]</a><br><span class="tag ind">清单未见</span></td>
       </tr>
-    </table>
+    </table></div>
     <p class="note">
       <b>怎么读这张表：</b>中间的三个数字是"每天该吃到多少钙"，各国定得不一样，因为评估方法、膳食结构不同；右边一列才是本期要回答的问题——<b>要不要吃钙片</b>。四家答案完全一致。
     </p>
+    <div class="alarm" style="background:#F7FBF8;border:1px solid #CFE9D8;color:#2E6B4A">
+      🔎 <b>注意：四家的证据强度并不一样。</b>中国、美国是官方文件里<b>明文写了“不补”（标 <span class="tag">明文</span>）</b>；日本、英国是<b>官方推荐清单里没有钙这一项（标 <span class="tag ind">清单未见</span>）</b>——前者是直接表述，后者是“清单未见”的间接推论。<b>方向一致，强度不同。</b>口播里说“四个地方结论一样”是归纳；写进证据页就得分开标，别让“四份文件都写了不用补”变成字面误解。
+    </div>
     <div class="alarm">
       ⚠️ <b>别把这张表读成"某国标准更严"或"某国标准更松"：</b>推荐量是给<b>一整个人群</b>定的安全线，不是给你家孩子下的诊断。数值有高低，结论没有分歧——<b>看右列，别死磕中间的数字。</b>
     </div>
@@ -214,12 +230,12 @@
     <h2>五、那什么人才真的需要补钙？——各国在这件事上也是一致的</h2>
     <p class="note">"不用常规补"不等于"永远不补"。各国文件里都留了同一类例外，而且处理方式高度一致：<b>按体重算、按病情定、由医生开。</b></p>
 
-    <table>
+    <div class="tscroll"><table>
       <tr><th style="width:34%">情况</th><th>为什么需要</th><th style="width:30%">怎么补</th></tr>
       <tr>
         <td><b>早产儿 / 低出生体重儿</b><br><span style="font-size:12px;color:var(--sub)">&lt;37周 或 &lt;2500g</span></td>
         <td>先天钙储备不足，出生后又要快速长骨</td>
-        <td>按体重计算。中华预防医学会口径：钙 <b>70-120 mg/kg/天</b><a class="src" href="https://cspm.cma.org.cn/index/news?id=3181" target="_blank">[17]</a></td>
+        <td>按体重定<b>总钙摄入目标</b>：<b>70-120 mg/kg/天</b>（含母乳强化剂、早产儿配方奶里的钙，<b>不是在此之外再开这么多钙剂</b>）<a class="src" href="https://cspm.cma.org.cn/index/news?id=3181" target="_blank">[17]</a>，由医生评估</td>
       </tr>
       <tr>
         <td><b>双胎 / 多胎</b></td>
@@ -256,7 +272,7 @@
         <td>已经是疾病状态，不是预防。营养性佝偻病是<b>维生素 D 缺乏与钙缺乏共同构成的病因谱系</b>，我国以维 D 缺乏为主，但长期膳食钙极低也可单独致病<a class="src" href="https://cmab.yiigle.com/uploads/guide_html/4422.html" target="_blank">[23]</a></td>
         <td>按处方剂量，不自行加减</td>
       </tr>
-    </table>
+    </table></div>
 
     <div class="quote">
       英国 NHS 那份《无乳制品饮食儿童的补钙建议》，<b>标题就说明了它的适用对象</b>——只有当孩子因为过敏等原因不吃奶制品时，官方才会专门谈补钙
@@ -333,7 +349,7 @@
       ・长期全静脉营养<br>
       ・奶量长期严重不足；用米浆、燕麦奶、椰奶替代母乳或配方奶<br>
       ・生长曲线持续往下掉<br>
-      <span style="color:var(--sub)">这类孩子是按<b>体重</b>算剂量的（早产儿 70-120 mg/kg/天<a class="src" href="https://cspm.cma.org.cn/index/news?id=3181" target="_blank">[17]</a>），不是“200 毫克”能套的，更不是“一盒几片”。</span>
+      <span style="color:var(--sub)">这类孩子是按<b>体重</b>算<b>总摄入目标</b>的（早产儿 70-120 mg/kg/天，含强化剂和早产儿配方奶里的钙<a class="src" href="https://cspm.cma.org.cn/index/news?id=3181" target="_blank">[17]</a>），不是“200 毫克”能套的，更不是“一盒几片”。</span>
     </div>
 
     <div class="calc">
@@ -386,7 +402,7 @@
     </div>
 
     <div class="mini-h">走完 4 步，你会落在下面三种结论之一</div>
-    <table>
+    <div class="tscroll"><table>
       <tr><th style="width:40%">你的情况</th><th style="width:18%">结论</th><th>怎么做</th></tr>
       <tr>
         <td>奶量够 + 辅食有钙来源 + 没有高危因素</td>
@@ -403,7 +419,7 @@
         <td><span class="pill" style="background:#FFF0E0;color:#B4621E">先就医</span></td>
         <td>查 25(OH)D 等指标，<b>别自行加钙</b></td>
       </tr>
-    </table>
+    </table></div>
 
     <div class="alarm" style="background:#FFF0F0;border-color:#D9534F;color:#A33">
       🚨 <b>出现下面这些情况，不要在家观察，也不要先纠结补不补钙：</b><br>
@@ -441,7 +457,7 @@
     <div class="grid2" data-page-node-id="MHpZDFFegeFLtVnCbQy0KN">
       <div class="calc" style="border-left-color:var(--ok)" data-page-node-id="PyeAr7WL96l6ghigcLrFCX">
         <b style="color:var(--ok)" data-page-node-id="MpoCkQE4yZy4G2XVAoYp5c">① 别把"不用补钙"读成"什么都不用管"</b><br data-page-node-id="Z2Idet4mQE0B6zGjw9gjP5">
-        钙够不等于什么都不用管。除了钙，还有<b>奶量是否够、辅食结构是否合理、维生素 D 有没有补</b>这几件事——维生素 D 是独立于补钙的另一个话题，本页不展开，但别因为"不用补钙"就把它一起停了。
+        钙够不等于什么都不用管。除了钙，还有<b>奶量是否够、辅食结构是否合理、维生素 D 有没有补</b>这几件事——维生素 D 是独立于补钙的另一个话题，本页不展开，但别因为"不用补钙"就把它一起停了。<br><b>第 26 条原文是两句连写</b>：前半句是维 D 要补，后半句才是钙一般不用补<a class="src" href="https://www.nhc.gov.cn/wjw/gfxwj/201202/f02a200dcda34f62b86f0b768443b820.shtml" target="_blank">[11]</a>——这条本身，就是“别只做一半”的最好注脚。
       </div>
       <div class="calc" style="border-left-color:var(--warn)" data-page-node-id="ZfH3oGY67TOpvkUjSAA0Dy">
         <b style="color:var(--warn)" data-page-node-id="mQFYqorJCCkztvZCk1ThF1">② 盲目补钙反而有害</b><br data-page-node-id="If7ULig8s177kIUJlRQTlj">
@@ -451,7 +467,7 @@
     </div>
     <div class="calc" style="margin-top:14px" data-page-node-id="eMIvaVM39pfAILszmCnyWz">
       <b data-page-node-id="Fuhl78JUnm21g4CwWYrAae">③ 真需要补的人，剂量由医生定</b><br data-page-node-id="b36HnYJY4XAzOOnwKUho02">
-      早产儿、低出生体重儿是唯一有明确"按体重给量"口径的一类——中华预防医学会儿童保健分会：钙 <b>70-120 mg/kg/天</b><a class="src" href="https://cspm.cma.org.cn/index/news?id=3181" target="_blank">[17]</a>。换句话说，<b>该补多少是按公斤算出来的，不是按"一盒几片"吃的。</b><br><br>
+      早产儿、低出生体重儿是唯一有明确"按体重定总摄入"口径的一类——中华预防医学会儿童保健分会：钙 <b>70-120 mg/kg/天</b><a class="src" href="https://cspm.cma.org.cn/index/news?id=3181" target="_blank">[17]</a>。换句话说，<b>每天该吃进多少钙是按公斤算出来的（含奶和强化剂里的钙），不是按"一盒几片"吃的。</b><br><br>
       完整的八类情况见<b>第五节</b>表格。<b>健康足月儿、奶量正常，不需要常规补钙。</b>
     </div>
   </div>
@@ -467,7 +483,7 @@
       <li>[5] 科普中国《乳母营养》：母乳钙约 34mg/100ml：<a href="https://www.kepuchina.cn/article/articleinfo?business_type=100&amp;classify=0&amp;ar_id=254283" target="_blank">kepuchina.cn</a></li>
       <li>[6] 人民网（中国营养学会来源）：母乳钙约 30mg/100ml：<a href="https://health.people.com.cn/n1/2016/0601/c404200-28403017.html" target="_blank">health.people.com.cn</a></li>
       <li>[7] 百度健康：1 段配方奶钙 40-60mg/100ml：<a href="https://health.baidu.com/m/detail/ar_6743469372529569963" target="_blank">health.baidu.com</a></li>
-      <li>[8] GB 10765-2021 规定 1 段钙含量 12-35mg/100kJ（清远市妇幼保健院采购公告引用国标）：<a href="http://www.qyfy.com.cn/news/news4/2024-11-15/3935.html" target="_blank">qyfy.com.cn</a></li>
+      <li>[8] 《食品安全国家标准 婴儿配方食品》(GB 10765-2021) 官方全文：矿物质表「钙 12-35 mg/100kJ」、即食能量 250-295 kJ/100ml（<b>国标只规定区间，没有“50mg/100ml”这个值</b>）：<a href="https://www.cfsa.net.cn/UpLoadFiles/news/upload/2021/2021-05/db12a227-68de-4240-861f-9fadb9565e0f.pdf" target="_blank">cfsa.net.cn（PDF）</a> ｜ 备份：<a href="http://www.qyfy.com.cn/news/news4/2024-11-15/3935.html" target="_blank">qyfy.com.cn</a></li>
       <li>[9] 央视网：钙吸收率母乳 55%-60%、配方奶约 40%<b style="color:#E8733A">（注：该文采用的"摄入量"为 2003 年旧版标准，本页<b>仅</b>引用其吸收率数据）</b>：<a href="https://discovery.cctv.com/20070207/100790.shtml" target="_blank">discovery.cctv.com</a></li>
       <li>[10] 复旦大学附属妇产科医院：钙吸收率母乳 67%、配方奶 25%<b style="color:#E8733A">（口径与[9]差异较大，见第二模块说明）</b>：<a href="https://www.fckyy.org.cn/news/content/id/463/pid=16951.html" target="_blank">fckyy.org.cn</a></li>
       <li>[11] 原卫生部《母婴健康素养——基本知识与技能（试行）》（卫办妇社函〔2012〕31 号）第二十六条原文，含"正常足月新生儿出生后 6 个月内一般不用补充钙剂"：<a href="https://www.nhc.gov.cn/wjw/gfxwj/201202/f02a200dcda34f62b86f0b768443b820.shtml" target="_blank">nhc.gov.cn</a></li>
@@ -485,6 +501,7 @@
       <li>[23] 中华医学会儿科学分会儿童保健学组《中国儿童维生素 D 营养相关临床问题实践指南》（中华儿科杂志 2022;60(5):387-394）：营养性佝偻病为维生素 D 缺乏与钙缺乏共同构成的病因谱系：<a href="https://cmab.yiigle.com/uploads/guide_html/4422.html" target="_blank">cmab.yiigle.com</a></li>
       <li>[24] 科普中国《适宜摄入量（AI）》定义：“纯母乳喂养的足月产健康婴儿，从出生至 4—6 个月，其营养素全部来自母乳，故母乳中的营养素含量即是婴儿的 AI 值”：<a href="https://www.kepuchina.cn/article/articleinfo?business_type=100&amp;ar_id=242973" target="_blank">kepuchina.cn</a></li>
       <li>[25] Institute of Medicine《Dietary Reference Intakes for Calcium and Vitamin D》(2011)：0-6 月 AI 按<b>母乳平均摄入量</b>设定，且 AI 提供的吸收钙足以满足要因法估算的需求（Gibson 等《Principles of Nutritional Assessment》23a.5 节转录）：<a href="https://med.libretexts.org/Bookshelves/Nutrition/Principles_of_Nutritional_Assessment_3e_(Gibson_et_al.)/23:_Calcium_(Chapter_23a)/23.05:_Nutrient_reference_values_for_calcium_(23a.5)" target="_blank">med.libretexts.org</a></li>
+      <li>[26] 国家孕婴网科普（转载）：0-6 月婴儿平均母乳摄入量 780ml/天、母乳钙约 259mg/L，折算约 202mg/天：<a href="http://beijinghong.com/a/201902/52552.html" target="_blank">beijinghong.com</a></li>
     </ul>
   </div>
 
@@ -534,8 +551,8 @@ comp.setOption({
       return s;
     }
   },
-  legend:{data:['母乳','配方奶'], top:0},
-  grid:{left:50,right:20,top:36,bottom:36},
+  legend:{show:false},
+  grid:{left:50,right:20,top:46,bottom:36},
   xAxis:{type:'category', data:['每日摄入钙（与AI比）','每日可吸收钙（估算）'], axisLabel:{fontSize:12.5}},
   yAxis:{type:'value', name:'mg', nameTextStyle:{fontSize:12}, splitLine:{lineStyle:{color:'#F3ECE4'}}},
   series:[
